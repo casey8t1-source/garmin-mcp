@@ -14,7 +14,7 @@
   // OAuth clients, grants and tokens, plus the cached Garmin bearer token.
   // Without an id, the first `wrangler deploy` provisions the namespace
   // ("garmin-mcp-oauth-kv") and later deploys keep using it.
- "kv_namespaces": [{ "binding": "OAUTH_KV", "id": "7dd68b8af9c44130b0a9fe4f3e31d61e" }], ,
+ "kv_namespaces": [{ "binding": "OAUTH_KV", "id": "7dd68b8af9c44130b0a9fe4f3e31d61e" }], 
   "vars": {
     // "global" (connect.garmin.com) or "cn" (connect.garmin.cn)
     "GARMIN_REGION": "global",
